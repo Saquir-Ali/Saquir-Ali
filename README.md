@@ -5,7 +5,7 @@
 
 <!-- Typing Intro -->
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=32&pause=1000&color=00FFFF&center=true&vCenter=true&width=800&lines=Hi+there!+I'm+Saquir+Ali+👋;B.Tech+Student+%7C+Java+%26+Web+Developer;Building+cool+things+at+Kaam+Dikhao+🚀" alt="Typing Intro"/>
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=32&pause=1000&color=00FFFF&center=true&vCenter=true&width=800&lines=Hi+there!+I'm+Saquir+Ali+👋;B.Tech+Student+%7C+Java+%26+Web+Developer;Building+cool+things+at+NextLayer+🚀" alt="Typing Intro"/>
 </div>
 
 ---
