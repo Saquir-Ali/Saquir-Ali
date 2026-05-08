@@ -48,19 +48,6 @@
 
 ---
 
-## 📊 GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Saquir-Ali&show_icons=true&theme=tokyonight&hide_border=true" height="160"/>
-  <!-- <img src="https://github-readme-streak-stats.herokuapp.com/?user=Saquir-Ali&theme=tokyonight&hide_border=true" height="160"/> -->
-</div>
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Saquir-Ali&layout=compact&theme=tokyonight&hide_border=true" height="150"/>
-</div>
-
----
-
 ## ✨ Quote of the Day
 > “Code is like humor. When you have to explain it, it’s bad.”  
 > — *Cory House*
